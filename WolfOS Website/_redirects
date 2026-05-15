@@ -1,0 +1,10 @@
+# WolfOS — Cloudflare Pages redirects
+# https://developers.cloudflare.com/pages/configuration/redirects/
+
+# ----- ISO download -----
+# The WolfOS ISO (~8.4 GB) is way over Cloudflare Pages' per-file limit.
+# Host it elsewhere — Cloudflare R2, Backblaze B2, your own CDN — then
+# uncomment the line below and replace the URL. The in-site link
+# (/WolfOS-1.2.iso) will 302-redirect to your real download.
+#
+# /WolfOS-1.2.iso  https://your-cdn.example.com/WolfOS-1.2.iso  302

@@ -1,0 +1,45 @@
+# WolfOS — Cloudflare Pages headers
+# https://developers.cloudflare.com/pages/configuration/headers/
+
+# ---------- Security defaults on every page ----------
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: interest-cohort=(), browsing-topics=()
+
+# ---------- HTML pages — always revalidate so updates roll out ----------
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# ---------- Service worker — never cache (so SW updates ship instantly) ----------
+/service-worker.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
+# ---------- PWA manifest ----------
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=300
+
+# ---------- Site JS / CSS (no hashed names — moderate cache) ----------
+/styles.css
+  Cache-Control: public, max-age=86400
+
+/script.js
+  Cache-Control: public, max-age=86400
+
+/firebase.js
+  Cache-Control: public, max-age=86400
+
+/download.js
+  Cache-Control: public, max-age=86400
+
+/account.js
+  Cache-Control: public, max-age=86400
+
+# ---------- Icons / images ----------
+/icon-*.png
+  Cache-Control: public, max-age=604800
+
+# ---------- Demo bundle — hashed filenames, safe to cache forever ----------
+/demo/assets/*
+  Cache-Control: public, max-age=31536000, immutable

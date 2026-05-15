@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Every feature of WolfOS Core 1.2 — speed, privacy, design, built-in apps, updates and open source." />
+<title>Features — WolfOS Core 1.2</title>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" type="image/png" href="icon-192.png" />
+<link rel="apple-touch-icon" href="icon-192.png" />
+<meta name="theme-color" content="#2563eb" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body data-page="features">
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="WolfOS home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32">
+          <defs>
+            <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#1d4ed8"/>
+              <stop offset="100%" stop-color="#38bdf8"/>
+            </linearGradient>
+          </defs>
+          <path d="M16 3 L4 10 L7 14 L4 18 L9 22 L13 19 L16 22 L19 19 L23 22 L28 18 L25 14 L28 10 Z" fill="url(#logoGrad)"/>
+          <circle cx="12" cy="15" r="1.6" fill="#fff"/>
+          <circle cx="20" cy="15" r="1.6" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="logo-text">WolfOS</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="features.html" class="active">Features</a>
+      <a href="apps.html">Apps</a>
+      <a href="editions.html">Editions</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="download.html" class="btn btn-primary btn-sm">
+        Download
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+<button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="features.html">Features</a>
+  <a href="apps.html">Apps</a>
+  <a href="editions.html">Editions</a>
+  <a href="download.html" class="btn btn-primary btn-block">Download WolfOS Core 1.2</a>
+</div>
+
+<main>
+
+  <!-- ============== PAGE HERO ============== -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow reveal">Features</span>
+      <h1 class="reveal">Everything WolfOS Core 1.2 can do.</h1>
+      <p class="lead reveal">
+        A complete operating system that's fast, private, and a pleasure to use.
+        Here's the full picture — and where to dig deeper.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============== FEATURE SPLITS ============== -->
+  <section class="section">
+    <div class="container">
+
+      <!-- Speed -->
+      <div class="split reveal">
+        <div class="split-text">
+          <span class="eyebrow">Performance</span>
+          <h2>Fast from the first second.</h2>
+          <p>WolfOS Core 1.2 boots quickly, wakes instantly, and keeps apps responsive — whether you're on a brand-new laptop or a machine that's been around for years.</p>
+          <ul class="split-list">
+            <li><strong>Quick boot</strong> — at the desktop and ready to work in moments</li>
+            <li><strong>Instant apps</strong> — programs open without the wait</li>
+            <li><strong>Light on resources</strong> — leaves memory free for what matters</li>
+          </ul>
+          <p style="margin-top:22px;"><a href="performance.html" class="btn btn-outline">Explore performance →</a></p>
+        </div>
+        <div class="split-visual">
+          <div class="win">
+            <div class="win-bar">
+              <span class="win-dot r"></span><span class="win-dot y"></span><span class="win-dot g"></span>
+              <span class="win-name">Terminal</span>
+            </div>
+            <div class="win-body win-term"><span class="p">wolf@wolfos</span>:<span class="o">~</span>$ <span class="c">wolfos boot-time</span><br/><span class="o">Last boot reached desktop quickly.</span><br/><span class="p">wolf@wolfos</span>:<span class="o">~</span>$ <span class="c">wolfos resources</span><br/><span class="ok">&#10003; Memory: plenty free</span><br/><span class="ok">&#10003; CPU: idle and cool</span><br/><span class="p">wolf@wolfos</span>:<span class="o">~</span>$ <span class="cur"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Privacy -->
+      <div class="split reverse reveal">
+        <div class="split-text">
+          <span class="eyebrow">Privacy &amp; Security</span>
+          <h2>Private by design, not by setting.</h2>
+          <p>WolfOS doesn't watch you. There's no telemetry collecting your activity in the background, and every app runs sandboxed so it can only touch what you allow.</p>
+          <ul class="split-list">
+            <li><strong>Zero telemetry</strong> — nothing phones home by default</li>
+            <li><strong>Sandboxed apps</strong> — programs stay in their own lane</li>
+            <li><strong>Clear permissions</strong> — you decide what each app can access</li>
+          </ul>
+          <p style="margin-top:22px;"><a href="security.html" class="btn btn-outline">Explore privacy &amp; security →</a></p>
+        </div>
+        <div class="split-visual">
+          <div class="visual-card">
+            <svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Design -->
+      <div class="split reveal">
+        <div class="split-text">
+          <span class="eyebrow">Design &amp; Experience</span>
+          <h2>An interface that feels calm.</h2>
+          <p>Every screen in WolfOS shares the same visual language — measured spacing, clean typography, and gentle motion. It looks good, and more importantly, it stays out of your way.</p>
+          <ul class="split-list">
+            <li><strong>Consistent everywhere</strong> — apps that feel like one product</li>
+            <li><strong>Light &amp; dark</strong> — a polished theme for any time of day</li>
+            <li><strong>Considered motion</strong> — animation that guides, never distracts</li>
+          </ul>
+          <p style="margin-top:22px;"><a href="design.html" class="btn btn-outline">Explore the design →</a></p>
+        </div>
+        <div class="split-visual">
+          <div class="win">
+            <div class="win-bar">
+              <span class="win-dot r"></span><span class="win-dot y"></span><span class="win-dot g"></span>
+              <span class="win-name">Settings</span>
+            </div>
+            <div class="win-body win-settings">
+              <div class="set-row">
+                <div><div class="set-label">Dark mode</div><div class="set-sub">Easier on the eyes at night</div></div>
+                <span class="toggle on"></span>
+              </div>
+              <div class="set-row">
+                <div><div class="set-label">Reduce motion</div><div class="set-sub">Calmer animations</div></div>
+                <span class="toggle"></span>
+              </div>
+              <div class="set-row">
+                <div><div class="set-label">Accent colour</div><div class="set-sub">WolfOS Blue</div></div>
+                <span class="toggle on"></span>
+              </div>
+              <div class="set-row">
+                <div><div class="set-label">Night light</div><div class="set-sub">Warm the display after sunset</div></div>
+                <span class="toggle"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Apps -->
+      <div class="split reverse reveal">
+        <div class="split-text">
+          <span class="eyebrow">Built-in Apps</span>
+          <h2>The essentials, already here.</h2>
+          <p>WolfOS Core 1.2 ships with everything you need to get started — a fast browser, a clean file manager, a capable terminal, a text editor, and more. No setup marathon required.</p>
+          <ul class="split-list">
+            <li><strong>Prowl Browser</strong> — quick, private web browsing</li>
+            <li><strong>Files, Terminal &amp; Editor</strong> — for everyday work and tinkering</li>
+            <li><strong>One package manager</strong> — install anything else in seconds</li>
+          </ul>
+          <p style="margin-top:22px;"><a href="apps.html" class="btn btn-outline">Explore the apps →</a></p>
+        </div>
+        <div class="split-visual">
+          <div class="win">
+            <div class="win-bar">
+              <span class="win-dot r"></span><span class="win-dot y"></span><span class="win-dot g"></span>
+              <span class="win-name">Files</span>
+            </div>
+            <div class="win-body win-files">
+              <div class="win-fside">
+                <div class="win-fitem active"><i></i>Home</div>
+                <div class="win-fitem"><i></i>Documents</div>
+                <div class="win-fitem"><i></i>Downloads</div>
+                <div class="win-fitem"><i></i>Pictures</div>
+              </div>
+              <div class="win-fmain">
+                <div class="file"><div class="file-ico folder"></div><span>Projects</span></div>
+                <div class="file"><div class="file-ico folder"></div><span>Music</span></div>
+                <div class="file"><div class="file-ico doc"></div><span>notes.md</span></div>
+                <div class="file"><div class="file-ico doc"></div><span>plan.txt</span></div>
+                <div class="file"><div class="file-ico"></div><span>wolf.png</span></div>
+                <div class="file"><div class="file-ico doc"></div><span>todo.md</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============== SAYING ============== -->
+  <div class="saying reveal">
+    <span class="saying-mark">&ldquo;</span>
+    <p>Make everything as simple as possible, but not simpler.</p>
+    <cite>Albert Einstein</cite>
+  </div>
+
+  <!-- ============== MORE FEATURES GRID ============== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">And more</span>
+        <h2>The rest of the picture.</h2>
+        <p>Smaller things that add up to an operating system you can trust day to day.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9M3 12h9V3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Reliable updates</h3>
+          <p>Updates download and install in the background. If one ever causes trouble, roll back to the previous version in a click.</p>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Open source</h3>
+          <p>Every line of WolfOS is open for anyone to read, audit, and improve. No hidden behaviour, no lock-in.</p>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C7 7 5 11 5 14a7 7 0 0 0 14 0c0-3-2-7-7-12Z" fill="currentColor"/></svg>
+          </div>
+          <h3>Efficient by default</h3>
+          <p>Smart power management keeps laptops cool and quiet, and stretches battery life further between charges.</p>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="currentColor"/></svg>
+          </div>
+          <h3>Yours to customize</h3>
+          <p>Themes, layout, shortcuts, defaults — shape WolfOS around the way you actually work.</p>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" fill="currentColor"/></svg>
+          </div>
+          <h3>Community supported</h3>
+          <p>A friendly community, clear documentation, and a public roadmap — help is never far away.</p>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Simple to install</h3>
+          <p>Flash one image to a USB drive, boot it, and follow a short, friendly installer. You're running WolfOS in minutes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== CTA ============== -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-card reveal">
+        <h2>See it for yourself.</h2>
+        <p>Download WolfOS Core 1.2 — free, open source, and ready to install today.</p>
+        <div class="cta-row">
+          <a href="download.html" class="btn btn-primary btn-lg">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            Download WolfOS Core 1.2
+          </a>
+        </div>
+        <div class="cta-meta">
+          <code>WolfOS-1.2.iso</code><span>·</span><span>~8.4 GB</span><span>·</span><span>x86_64</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 3 L4 10 L7 14 L4 18 L9 22 L13 19 L16 22 L19 19 L23 22 L28 18 L25 14 L28 10 Z" fill="url(#logoGrad)"/>
+              <circle cx="12" cy="15" r="1.6" fill="#fff"/>
+              <circle cx="20" cy="15" r="1.6" fill="#fff"/>
+            </svg>
+          </span>
+          <span class="logo-text">WolfOS</span>
+        </a>
+        <p>A modern operating system, free and open source.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>WolfOS</h4>
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="apps.html">Apps</a>
+          <a href="editions.html">Editions</a>
+        </div>
+        <div>
+          <h4>Features</h4>
+          <a href="performance.html">Performance</a>
+          <a href="security.html">Privacy &amp; Security</a>
+          <a href="design.html">Design</a>
+          <a href="apps.html">Built-in Apps</a>
+        </div>
+        <div>
+          <h4>Get WolfOS</h4>
+          <a href="download.html">Download Core 1.2</a>
+          <a href="editions.html">Lite — coming soon</a>
+          <a href="editions.html">Odyssey — coming soon</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 The Wolf Project · Free and open source</span>
+      <span class="footer-version">WolfOS Core 1.2</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

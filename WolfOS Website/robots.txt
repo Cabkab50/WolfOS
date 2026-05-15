@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# The demo is fine to crawl, but it's a JS app — search engines won't
+# get much from it. Leaving it allowed in case anyone wants the metadata.

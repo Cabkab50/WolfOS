@@ -1,0 +1,97 @@
+
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>WolfOS</title>
+      <style>
+      html, body { height: 100%; margin: 0; overflow: hidden; background: black; }
+      #root { height: 100%; }
+      /* Hide scrollbars everywhere */
+      * { scrollbar-width: none; }
+      *::-webkit-scrollbar { display: none; }
+
+      /* ── WolfOS custom cursor ─────────────────────────────────────────── */
+      html, body, * { cursor: none !important; }
+      /* Iframes (embedded webviews) keep their own cursor */
+      iframe { cursor: auto !important; }
+
+      .wolf-cursor {
+        position: fixed; left: 0; top: 0;
+        pointer-events: none;
+        z-index: 2147483647;
+        width: 32px; height: 32px;
+        display: flex; align-items: center; justify-content: center;
+        will-change: transform;
+        transition: width 0.12s ease-out, height 0.12s ease-out, opacity 0.2s;
+      }
+      .wolf-cursor[data-hidden="1"] { opacity: 0; }
+
+      /* DEFAULT — small white dot */
+      .wolf-cursor[data-state="default"]::before {
+        content: '';
+        width: 10px; height: 10px;
+        border-radius: 50%;
+        background: white;
+        box-shadow:
+          0 0 8px rgba(255,255,255,0.6),
+          0 0 0 1px rgba(0,0,0,0.7);
+      }
+
+      /* HOVER — animated rainbow ring */
+      .wolf-cursor[data-state="hover"] { width: 38px; height: 38px; }
+      .wolf-cursor[data-state="hover"]::before {
+        content: '';
+        width: 100%; height: 100%;
+        border-radius: 50%;
+        background: conic-gradient(
+          from 0deg,
+          #ff0080, #ff8c00, #ffd400,
+          #00d97a, #00b3ff, #6f3dff,
+          #ff0080
+        );
+        -webkit-mask: radial-gradient(circle, transparent 56%, black 60%);
+                mask: radial-gradient(circle, transparent 56%, black 60%);
+        animation: wolfCursorSpin 1.8s linear infinite;
+        filter: drop-shadow(0 0 6px rgba(255,255,255,0.45));
+      }
+      .wolf-cursor[data-state="hover"]::after {
+        content: '';
+        position: absolute;
+        width: 5px; height: 5px;
+        border-radius: 50%;
+        background: white;
+        box-shadow: 0 0 0 1px rgba(0,0,0,0.55);
+      }
+
+      /* DRAG — crosshair (two crossed lines) */
+      .wolf-cursor[data-state="drag"]::before {
+        content: '';
+        position: absolute;
+        width: 2px; height: 26px;
+        background: white;
+        box-shadow: 0 0 0 1px rgba(0,0,0,0.7);
+      }
+      .wolf-cursor[data-state="drag"]::after {
+        content: '';
+        position: absolute;
+        width: 26px; height: 2px;
+        background: white;
+        box-shadow: 0 0 0 1px rgba(0,0,0,0.7);
+      }
+
+      @keyframes wolfCursorSpin {
+        from { transform: rotate(0deg); }
+        to   { transform: rotate(360deg); }
+      }
+    </style>
+      <script type="module" crossorigin src="./assets/index-CEGqJwag.js"></script>
+      <link rel="stylesheet" crossorigin href="./assets/index-B0fTs-ji.css">
+    </head>
+
+    <body>
+      <div id="root"></div>
+    </body>
+  </html>
+  
